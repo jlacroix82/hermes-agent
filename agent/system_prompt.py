@@ -492,7 +492,7 @@ def _zone_bits(now: Any, tz: Any) -> list[str]:
     return bits
 
 
-def _timestamp_line(agent: Any) -> str:
+def _session_date_line(agent: Any) -> str:
     """Date-only so the prompt is byte-stable for the day; zone + offset so
     tools needn't guess EST vs EDT. Long-lived sessions get an "as of" line on
     rebuild days (the cache prefix is already invalidated at that boundary)."""
@@ -514,6 +514,13 @@ def _timestamp_line(agent: Any) -> str:
                            "— trust this over the start date for what day it is now; query tools for exact time.")
     if getattr(agent, "_bot_chat_timeless_prompt", False):
         timestamp_line = f"Timezone: {', '.join(_bits)}" if _bits else ""
+    return timestamp_line
+
+
+def _timestamp_line(agent: Any) -> str:
+    from agent import turn_date
+
+    timestamp_line = turn_date.GUIDE if turn_date.enabled(agent) else _session_date_line(agent)
     trailer = (("Session ID", agent.session_id if agent.pass_session_id else None), ("Model", agent.model),
                ("Provider", agent.provider), ("Platform", agent.platform))
     return timestamp_line + "".join(f"\n{label}: {value}" for label, value in trailer if value)

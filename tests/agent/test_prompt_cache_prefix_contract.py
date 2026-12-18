@@ -107,3 +107,52 @@ def test_skill_turn_keeps_its_scaffold_bytes_across_the_tool_loop(caching_route)
     main = srv.main_requests()
     assert len(main) == 3
     assert not _prefix_breaks(main), f"skill scaffold re-sent with different bytes: {_prefix_breaks(main)}"
+
+
+def test_runtime_date_follows_the_project_and_survives_replay(caching_route, monkeypatch):
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+
+    import agent.turn_context as context
+    import hermes_time
+    import hermes_yaml as yaml
+
+    srv, home = caching_route
+    cfg = home / "config.yaml"
+    settings = yaml.safe_load(cfg.read_text(encoding="utf-8"))
+    settings.setdefault("agent", {})["turn_date_context"] = True
+    cfg.write_text(yaml.safe_dump(settings), encoding="utf-8")
+    zone = ZoneInfo("America/New_York")
+    monkeypatch.setattr(hermes_time, "get_timezone", lambda: zone)
+    clock = [datetime(2026, 12, 18, 23, 59, tzinfo=zone)]
+    monkeypatch.setattr(hermes_time, "now", lambda: clock[0])
+    original = context._reset_per_turn_agent_state
+
+    def admit(agent, *args, **kwargs):
+        value = original(agent, *args, **kwargs)
+        agent._current_turn_timestamp = clock[0].timestamp()
+        return value
+
+    monkeypatch.setattr(context, "_reset_per_turn_agent_state", admit)
+    srv.push(ToolCall("terminal", {"command": "echo recorded"}), Text("first"), Text("second"))
+    agent = _agent(srv, home)
+    try:
+        project = "stable project material " * 500
+        before = agent._build_system_prompt(None)
+        history = agent.run_conversation(project, conversation_history=[], task_id="t")["messages"]
+        clock[0] = datetime(2026, 12, 19, 0, 1, tzinfo=zone)
+        after = agent._build_system_prompt(None)
+        agent.run_conversation("today?", conversation_history=history, task_id="t")
+        assert before == after
+        requests = srv.main_requests()
+        assert len(requests) == 3
+        assert not _prefix_breaks(requests)
+        for req in requests:
+            wire = str(req["messages"])
+            assert wire.index("stable project material") < wire.index("2026-12-18")
+            assert wire.count("[Hermes turn date] 2026-12-18") == 1
+        assert "[Hermes turn date] 2026-12-19" in str(requests[-1]["messages"][-1])
+        assert "America/New_York" in str(requests[-1]["messages"][-1])
+        assert "-05:00" in str(requests[-1]["messages"][-1])
+    finally:
+        agent.close()
