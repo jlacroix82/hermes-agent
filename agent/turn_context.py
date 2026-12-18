@@ -48,6 +48,13 @@ def _preflight_request_tokens(
 ) -> int:
     """Token estimate for automatic preflight compression: a valid provider usage anchor,
     else the checkpoint-pruned native wire payload, else the generic estimator."""
+    from agent import turn_date
+
+    # The prologue stamps this small addition after the compaction decision.
+    return _base_preflight_tokens(agent, messages, system_prompt) + (96 if turn_date.enabled(agent) else 0)
+
+
+def _base_preflight_tokens(agent: Any, messages: list[dict[str, Any]], system_prompt: str) -> int:
     anchored = anchored_context_tokens(messages, getattr(agent, "_usage_anchor", None))
     agent._request_pressure_anchored = anchored is not None
     if anchored is not None:
@@ -1188,6 +1195,11 @@ def build_turn_context(
         agent, messages, current_turn_user_idx, plugin_user_context
     )
 
+    from agent import turn_date
+
+    plugin_user_context = turn_date.admit(
+        agent, plugin_user_context, enabled=not moa_active and turn_date.enabled(agent)
+    )
     _bind_interrupt_scope(agent, ra)
     ext_prefetch_cache = _memory_turn_start_and_prefetch(agent, original_user_message, turn_author)
 
