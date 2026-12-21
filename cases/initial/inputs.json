@@ -1,0 +1,898 @@
+[
+  {
+    "id": "66a1cf47",
+    "project": "Bike workshop",
+    "layout": 6,
+    "required": 0,
+    "answer": false,
+    "expected": -3.25,
+    "rects": [
+      {
+        "x": 27.5,
+        "y": 82,
+        "width": 128.75,
+        "height": 52
+      },
+      {
+        "x": 153,
+        "y": 82,
+        "width": 151.5,
+        "height": 52
+      }
+    ],
+    "probe": {
+      "gap": -3.25,
+      "sharedHeight": 52
+    },
+    "png": "203ff20053b0d45f96db655702aa8319d13887042ebf2a23e34058ee1687993c",
+    "width": 398
+  },
+  {
+    "id": "425164f3",
+    "project": "Flight recorder",
+    "layout": 7,
+    "required": 4,
+    "answer": false,
+    "expected": -35.75,
+    "rects": [
+      {
+        "x": 75.75,
+        "y": 82,
+        "width": 397.75,
+        "height": 96
+      },
+      {
+        "x": 437.75,
+        "y": 82,
+        "width": 369.5,
+        "height": 96
+      }
+    ],
+    "probe": {
+      "gap": -35.75,
+      "sharedHeight": 96
+    },
+    "png": "aad52635070446e9f7b6cae837ec121be25a6085516bd31725adf0da3ee1b064",
+    "width": 991
+  },
+  {
+    "id": "5c34a737",
+    "project": "Test flight",
+    "layout": 4,
+    "required": 0,
+    "answer": false,
+    "expected": 8,
+    "rects": [
+      {
+        "x": 32.25,
+        "y": 82,
+        "width": 182.25,
+        "height": 89
+      },
+      {
+        "x": 222.5,
+        "y": 82,
+        "width": 152.5,
+        "height": 89
+      }
+    ],
+    "probe": {
+      "gap": 8,
+      "sharedHeight": 89
+    },
+    "png": "a3f2a6b721c50b0b3852012edb244185da4c183af1fa75d828ca572b5b788c0d",
+    "width": 523
+  },
+  {
+    "id": "6621e590",
+    "project": "Departure board",
+    "layout": 1,
+    "required": 8,
+    "answer": false,
+    "expected": -19,
+    "rects": [
+      {
+        "x": 32.5,
+        "y": 82,
+        "width": 186.25,
+        "height": 47
+      },
+      {
+        "x": 199.75,
+        "y": 82,
+        "width": 101.75,
+        "height": 47
+      }
+    ],
+    "probe": {
+      "gap": -19,
+      "sharedHeight": 47
+    },
+    "png": "a84c7ecb667f501eeeffe106c2211a1bd5146cf8c13a6f2367cf3dd4601740eb",
+    "width": 425
+  },
+  {
+    "id": "06b9a496",
+    "project": "Flight recorder",
+    "layout": 7,
+    "required": 4,
+    "answer": false,
+    "expected": 9.5,
+    "rects": [
+      {
+        "x": 75.75,
+        "y": 82,
+        "width": 397.75,
+        "height": 96
+      },
+      {
+        "x": 483,
+        "y": 82,
+        "width": 369.5,
+        "height": 96
+      }
+    ],
+    "probe": {
+      "gap": 9.5,
+      "sharedHeight": 96
+    },
+    "png": "447674945f5f57141977a5e258f3d0b270a37d52e011d66d74061a203bb5ea08",
+    "width": 991
+  },
+  {
+    "id": "8bc10c41",
+    "project": "Parcel receiving",
+    "layout": 3,
+    "required": 16,
+    "answer": true,
+    "expected": 15.5,
+    "rects": [
+      {
+        "x": 61.5,
+        "y": 82,
+        "width": 317.75,
+        "height": 56
+      },
+      {
+        "x": 394.75,
+        "y": 82,
+        "width": 215.25,
+        "height": 56
+      }
+    ],
+    "probe": {
+      "gap": 15.5,
+      "sharedHeight": 56
+    },
+    "png": "4bf441e764c66e65d662b4d823a40a44c0f269f4f03c9133d6cb2d1dd8988bb2",
+    "width": 810
+  },
+  {
+    "id": "6116c0fc",
+    "project": "Assembly line",
+    "layout": 0,
+    "required": 0,
+    "answer": true,
+    "expected": 0,
+    "rects": [
+      {
+        "x": 21.25,
+        "y": 82,
+        "width": 106.5,
+        "height": 65
+      },
+      {
+        "x": 127.75,
+        "y": 82,
+        "width": 132.75,
+        "height": 65
+      }
+    ],
+    "probe": {
+      "gap": 0,
+      "sharedHeight": 65
+    },
+    "png": "e45ed6617348b73f84f12bd9c18ca268707b4a5f67a2922876e00ed5406f735c",
+    "width": 360
+  },
+  {
+    "id": "ef5f6f42",
+    "project": "Stage manager",
+    "layout": 5,
+    "required": 12,
+    "answer": false,
+    "expected": -1.5,
+    "rects": [
+      {
+        "x": 49.75,
+        "y": 82,
+        "width": 245.25,
+        "height": 73
+      },
+      {
+        "x": 293.5,
+        "y": 82,
+        "width": 284.5,
+        "height": 73
+      }
+    ],
+    "probe": {
+      "gap": -1.5,
+      "sharedHeight": 73
+    },
+    "png": "bdffa436d16521b4f28cb656040b8fab428d73889576fda73740d80b284bfd29",
+    "width": 717
+  },
+  {
+    "id": "9c566d47",
+    "project": "Parcel receiving",
+    "layout": 3,
+    "required": 16,
+    "answer": true,
+    "expected": 16,
+    "rects": [
+      {
+        "x": 61.5,
+        "y": 82,
+        "width": 317.75,
+        "height": 56
+      },
+      {
+        "x": 395.25,
+        "y": 82,
+        "width": 215.25,
+        "height": 56
+      }
+    ],
+    "probe": {
+      "gap": 16,
+      "sharedHeight": 56
+    },
+    "png": "1894c84ac8773ef85fad8b84a5ad3aba8fd41d55568752b3f389c2bafc57e66d",
+    "width": 810
+  },
+  {
+    "id": "0735fa29",
+    "project": "Departure board",
+    "layout": 1,
+    "required": 8,
+    "answer": false,
+    "expected": 10.75,
+    "rects": [
+      {
+        "x": 32.5,
+        "y": 82,
+        "width": 186.25,
+        "height": 47
+      },
+      {
+        "x": 229.5,
+        "y": 82,
+        "width": 101.75,
+        "height": 47
+      }
+    ],
+    "probe": {
+      "gap": 10.75,
+      "sharedHeight": 47
+    },
+    "png": "0874af494cc01ea1d6aa1d160321b7729e54951100de687282a88c50b5afbd66",
+    "width": 425
+  },
+  {
+    "id": "cc840cbf",
+    "project": "Bike workshop",
+    "layout": 6,
+    "required": 0,
+    "answer": true,
+    "expected": 0.25,
+    "rects": [
+      {
+        "x": 27.5,
+        "y": 82,
+        "width": 128.75,
+        "height": 52
+      },
+      {
+        "x": 156.5,
+        "y": 82,
+        "width": 151.5,
+        "height": 52
+      }
+    ],
+    "probe": {
+      "gap": 0.25,
+      "sharedHeight": 52
+    },
+    "png": "cccd46ce43dce7ecd769577ca95f262887cd77ef28ade8235d6bcfc0f8a4340d",
+    "width": 398
+  },
+  {
+    "id": "57722050",
+    "project": "Parcel receiving",
+    "layout": 3,
+    "required": 16,
+    "answer": false,
+    "expected": 19,
+    "rects": [
+      {
+        "x": 61.5,
+        "y": 82,
+        "width": 317.75,
+        "height": 56
+      },
+      {
+        "x": 398.25,
+        "y": 82,
+        "width": 215.25,
+        "height": 56
+      }
+    ],
+    "probe": {
+      "gap": 19,
+      "sharedHeight": 56
+    },
+    "png": "9f159f760aa56940ab97220b82b207ead652d1b6976706a7de13fffbe28010eb",
+    "width": 810
+  },
+  {
+    "id": "8a3a8295",
+    "project": "Assembly line",
+    "layout": 0,
+    "required": 0,
+    "answer": false,
+    "expected": -14,
+    "rects": [
+      {
+        "x": 21.25,
+        "y": 82,
+        "width": 106.5,
+        "height": 65
+      },
+      {
+        "x": 113.75,
+        "y": 82,
+        "width": 132.75,
+        "height": 65
+      }
+    ],
+    "probe": {
+      "gap": -14,
+      "sharedHeight": 65
+    },
+    "png": "99c1b24d61d1350c56fbd080f8d4e00f8b73b3452a3c13b45432fe99cdd563e8",
+    "width": 360
+  },
+  {
+    "id": "d1b803a4",
+    "project": "Stage manager",
+    "layout": 5,
+    "required": 12,
+    "answer": true,
+    "expected": 11.25,
+    "rects": [
+      {
+        "x": 49.75,
+        "y": 82,
+        "width": 245.25,
+        "height": 73
+      },
+      {
+        "x": 306.25,
+        "y": 82,
+        "width": 284.5,
+        "height": 73
+      }
+    ],
+    "probe": {
+      "gap": 11.25,
+      "sharedHeight": 73
+    },
+    "png": "a12cba9d86ceb2403eb1545593bafea35e3355c393a5f96363480de9e7ceb67f",
+    "width": 717
+  },
+  {
+    "id": "4f162a74",
+    "project": "Stem export",
+    "layout": 2,
+    "required": 0,
+    "answer": true,
+    "expected": 0,
+    "rects": [
+      {
+        "x": 52.25,
+        "y": 82,
+        "width": 266.25,
+        "height": 96
+      },
+      {
+        "x": 318.5,
+        "y": 82,
+        "width": 198.75,
+        "height": 96
+      }
+    ],
+    "probe": {
+      "gap": 0,
+      "sharedHeight": 96
+    },
+    "png": "6eff2eabd94ed1bf5bdfbb5f2fc73343ca6dc8da96629ab2a153a852fe4995ac",
+    "width": 630
+  },
+  {
+    "id": "edcc967b",
+    "project": "Test flight",
+    "layout": 4,
+    "required": 0,
+    "answer": true,
+    "expected": 0.5,
+    "rects": [
+      {
+        "x": 32.25,
+        "y": 82,
+        "width": 182.25,
+        "height": 89
+      },
+      {
+        "x": 215,
+        "y": 82,
+        "width": 152.5,
+        "height": 89
+      }
+    ],
+    "probe": {
+      "gap": 0.5,
+      "sharedHeight": 89
+    },
+    "png": "581c6d9f73ebb6bbef1d2eba649a1af3f7109f1a521eea10ae5941f52f81f27a",
+    "width": 523
+  },
+  {
+    "id": "91ab86ee",
+    "project": "Stage manager",
+    "layout": 5,
+    "required": 12,
+    "answer": true,
+    "expected": 12,
+    "rects": [
+      {
+        "x": 49.75,
+        "y": 82,
+        "width": 245.25,
+        "height": 73
+      },
+      {
+        "x": 307,
+        "y": 82,
+        "width": 284.5,
+        "height": 73
+      }
+    ],
+    "probe": {
+      "gap": 12,
+      "sharedHeight": 73
+    },
+    "png": "db98732e2b662fda194f43ff17744873e5d7d6a14574eea4e92b038b84528ee0",
+    "width": 717
+  },
+  {
+    "id": "e74973bc",
+    "project": "Assembly line",
+    "layout": 0,
+    "required": 0,
+    "answer": false,
+    "expected": 4.5,
+    "rects": [
+      {
+        "x": 21.25,
+        "y": 82,
+        "width": 106.5,
+        "height": 65
+      },
+      {
+        "x": 132.25,
+        "y": 82,
+        "width": 132.75,
+        "height": 65
+      }
+    ],
+    "probe": {
+      "gap": 4.5,
+      "sharedHeight": 65
+    },
+    "png": "9808fe22c042ecb70b4548773eedb5e5bab6dab6eb9ea8418782ced778ab89ab",
+    "width": 360
+  },
+  {
+    "id": "3417f57f",
+    "project": "Stage manager",
+    "layout": 5,
+    "required": 12,
+    "answer": false,
+    "expected": 30.75,
+    "rects": [
+      {
+        "x": 49.75,
+        "y": 82,
+        "width": 245.25,
+        "height": 73
+      },
+      {
+        "x": 325.75,
+        "y": 82,
+        "width": 284.5,
+        "height": 73
+      }
+    ],
+    "probe": {
+      "gap": 30.75,
+      "sharedHeight": 73
+    },
+    "png": "4f522505eb312dc1bc800508b3b852d53cec64e7ad6b2e9d5343de4477e950d0",
+    "width": 717
+  },
+  {
+    "id": "0652b813",
+    "project": "Departure board",
+    "layout": 1,
+    "required": 8,
+    "answer": true,
+    "expected": 7.25,
+    "rects": [
+      {
+        "x": 32.5,
+        "y": 82,
+        "width": 186.25,
+        "height": 47
+      },
+      {
+        "x": 226,
+        "y": 82,
+        "width": 101.75,
+        "height": 47
+      }
+    ],
+    "probe": {
+      "gap": 7.25,
+      "sharedHeight": 47
+    },
+    "png": "aa9f3730b6f19b8c2c93c8417361b5ea48482bed2cfba2fc9b96aa2fa49375a6",
+    "width": 425
+  },
+  {
+    "id": "ed4d6870",
+    "project": "Test flight",
+    "layout": 4,
+    "required": 0,
+    "answer": true,
+    "expected": 0,
+    "rects": [
+      {
+        "x": 32.25,
+        "y": 82,
+        "width": 182.25,
+        "height": 89
+      },
+      {
+        "x": 214.5,
+        "y": 82,
+        "width": 152.5,
+        "height": 89
+      }
+    ],
+    "probe": {
+      "gap": 0,
+      "sharedHeight": 89
+    },
+    "png": "278aa8d567d595a1d160396aeb85852c5801b575e4f29cd1121f304ece1f132e",
+    "width": 523
+  },
+  {
+    "id": "42d5a280",
+    "project": "Stem export",
+    "layout": 2,
+    "required": 0,
+    "answer": true,
+    "expected": 0.25,
+    "rects": [
+      {
+        "x": 52.25,
+        "y": 82,
+        "width": 266.25,
+        "height": 96
+      },
+      {
+        "x": 318.75,
+        "y": 82,
+        "width": 198.75,
+        "height": 96
+      }
+    ],
+    "probe": {
+      "gap": 0.25,
+      "sharedHeight": 96
+    },
+    "png": "8e23338097d1b27811913d96b6785c30f4073eeb5bc0e63f63baf563733e6513",
+    "width": 630
+  },
+  {
+    "id": "65502326",
+    "project": "Stem export",
+    "layout": 2,
+    "required": 0,
+    "answer": false,
+    "expected": 12.5,
+    "rects": [
+      {
+        "x": 52.25,
+        "y": 82,
+        "width": 266.25,
+        "height": 96
+      },
+      {
+        "x": 331,
+        "y": 82,
+        "width": 198.75,
+        "height": 96
+      }
+    ],
+    "probe": {
+      "gap": 12.5,
+      "sharedHeight": 96
+    },
+    "png": "9092886605c74093892d32b95aad31c2f9db9cf40da38c352a6061816da95d0e",
+    "width": 630
+  },
+  {
+    "id": "e76cb350",
+    "project": "Stem export",
+    "layout": 2,
+    "required": 0,
+    "answer": false,
+    "expected": -7.5,
+    "rects": [
+      {
+        "x": 52.25,
+        "y": 82,
+        "width": 266.25,
+        "height": 96
+      },
+      {
+        "x": 311,
+        "y": 82,
+        "width": 198.75,
+        "height": 96
+      }
+    ],
+    "probe": {
+      "gap": -7.5,
+      "sharedHeight": 96
+    },
+    "png": "e6f239b16328ed2cec3bfe1f4379f5683b3c44dd39cb8decdbf425e97d136780",
+    "width": 630
+  },
+  {
+    "id": "552f0a9a",
+    "project": "Departure board",
+    "layout": 1,
+    "required": 8,
+    "answer": true,
+    "expected": 8,
+    "rects": [
+      {
+        "x": 32.5,
+        "y": 82,
+        "width": 186.25,
+        "height": 47
+      },
+      {
+        "x": 226.75,
+        "y": 82,
+        "width": 101.75,
+        "height": 47
+      }
+    ],
+    "probe": {
+      "gap": 8,
+      "sharedHeight": 47
+    },
+    "png": "4fd2f3eac813462858fe24c8b381c8c958d5645042ab50e38c9d6366ac1705e5",
+    "width": 425
+  },
+  {
+    "id": "d80230eb",
+    "project": "Test flight",
+    "layout": 4,
+    "required": 0,
+    "answer": false,
+    "expected": -48.5,
+    "rects": [
+      {
+        "x": 32.25,
+        "y": 82,
+        "width": 182.25,
+        "height": 89
+      },
+      {
+        "x": 166,
+        "y": 82,
+        "width": 152.5,
+        "height": 89
+      }
+    ],
+    "probe": {
+      "gap": -48.5,
+      "sharedHeight": 89
+    },
+    "png": "b8cdd41c777e7c13593a453659f972586bf3bcb2b420596a4ce5695edd8be266",
+    "width": 523
+  },
+  {
+    "id": "d76703de",
+    "project": "Bike workshop",
+    "layout": 6,
+    "required": 0,
+    "answer": false,
+    "expected": 2.25,
+    "rects": [
+      {
+        "x": 27.5,
+        "y": 82,
+        "width": 128.75,
+        "height": 52
+      },
+      {
+        "x": 158.5,
+        "y": 82,
+        "width": 151.5,
+        "height": 52
+      }
+    ],
+    "probe": {
+      "gap": 2.25,
+      "sharedHeight": 52
+    },
+    "png": "d6e1198b3a4d10f64aff5f195076818e9a36c86de6d777aa863d1b6b859cd022",
+    "width": 398
+  },
+  {
+    "id": "bfe6e5e9",
+    "project": "Parcel receiving",
+    "layout": 3,
+    "required": 16,
+    "answer": false,
+    "expected": -3.25,
+    "rects": [
+      {
+        "x": 61.5,
+        "y": 82,
+        "width": 317.75,
+        "height": 56
+      },
+      {
+        "x": 376,
+        "y": 82,
+        "width": 215.25,
+        "height": 56
+      }
+    ],
+    "probe": {
+      "gap": -3.25,
+      "sharedHeight": 56
+    },
+    "png": "2e3ed4b887bc362a4ad947d9329c6f1e2df05378089a09d8de60527ee881aa0e",
+    "width": 810
+  },
+  {
+    "id": "f12fbaae",
+    "project": "Flight recorder",
+    "layout": 7,
+    "required": 4,
+    "answer": true,
+    "expected": 3.5,
+    "rects": [
+      {
+        "x": 75.75,
+        "y": 82,
+        "width": 397.75,
+        "height": 96
+      },
+      {
+        "x": 477,
+        "y": 82,
+        "width": 369.5,
+        "height": 96
+      }
+    ],
+    "probe": {
+      "gap": 3.5,
+      "sharedHeight": 96
+    },
+    "png": "a9503a3141189071b7ef67a668737dd5cd9349fb1a51c072f3971a3769169202",
+    "width": 991
+  },
+  {
+    "id": "229fcd6b",
+    "project": "Flight recorder",
+    "layout": 7,
+    "required": 4,
+    "answer": true,
+    "expected": 4,
+    "rects": [
+      {
+        "x": 75.75,
+        "y": 82,
+        "width": 397.75,
+        "height": 96
+      },
+      {
+        "x": 477.5,
+        "y": 82,
+        "width": 369.5,
+        "height": 96
+      }
+    ],
+    "probe": {
+      "gap": 4,
+      "sharedHeight": 96
+    },
+    "png": "6a5698b0d444c5154fbfaa868408685735fe13d4f2d23ce5ab862d90ca07fee7",
+    "width": 991
+  },
+  {
+    "id": "e75585c6",
+    "project": "Bike workshop",
+    "layout": 6,
+    "required": 0,
+    "answer": true,
+    "expected": 0,
+    "rects": [
+      {
+        "x": 27.5,
+        "y": 82,
+        "width": 128.75,
+        "height": 52
+      },
+      {
+        "x": 156.25,
+        "y": 82,
+        "width": 151.5,
+        "height": 52
+      }
+    ],
+    "probe": {
+      "gap": 0,
+      "sharedHeight": 52
+    },
+    "png": "81602e2cb0ffc3df4828419c34ff235540d1d6a0eacff382f0f5a04e59c3ddb9",
+    "width": 398
+  },
+  {
+    "id": "67188a04",
+    "project": "Assembly line",
+    "layout": 0,
+    "required": 0,
+    "answer": true,
+    "expected": 0.5,
+    "rects": [
+      {
+        "x": 21.25,
+        "y": 82,
+        "width": 106.5,
+        "height": 65
+      },
+      {
+        "x": 128.25,
+        "y": 82,
+        "width": 132.75,
+        "height": 65
+      }
+    ],
+    "probe": {
+      "gap": 0.5,
+      "sharedHeight": 65
+    },
+    "png": "76a8686168e6fb91dbdf280ba6af0cac6027736ef4a9214576a9aada5285cc11",
+    "width": 360
+  }
+]

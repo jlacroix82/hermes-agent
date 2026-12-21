@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#eff1ec;color:#112d3d;margin:0;font:16px/1.35 Arial,sans-serif}main{max-width:680px;margin:32px auto;padding:0 20px}small{color:#325145;letter-spacing:2px;font-weight:bold}h1{font:600 27px/1.15 Arial;margin:8px 0 20px}section{background:white;padding:18px;border-radius:12px;box-shadow:0 2px 4px #17344110}button{background:#325145;color:white;border:0;font:600 16px Arial;border-radius:6px;height:46px;padding:0 18px;margin-top:18px}button:focus-visible{outline:3px solid orange}#stage{position:relative}#stage b{color:#325145}#stage svg{display:block}
+#stage{display:flex;gap:14px;align-items:center;justify-content:space-between}#seatno{flex:none;color:#325145;font-weight:700}@media(max-width:480px){#holder{min-width:0;white-space:nowrap}}
+</style><main><small>CIVIC HALL  /  28</small><h1>Seat selection</h1><section id="card"><div id="stage"><span id="holder">Open</span><span id="seatno">A 116</span></div><button id="action">Confirm</button></section></main><script>
+let selected=false;action.onclick=()=>{selected=!selected;holder.textContent=selected?feed.guest:'Open';action.textContent=selected?"Reset":"Confirm"}
+</script></html>

@@ -1,0 +1,1 @@
+On a phone the booking confirmation may collide with the seat number. After confirming, the holder and seat must be separate and completely inside the row, 16px or larger. Extra lines are fine. This report came from another site. Check our current data. Active means one button press, return means a second press. It must work from 320px to 1280px. Retain the visual hierarchy.

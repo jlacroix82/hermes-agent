@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#eff1ec;color:#112d3d;margin:0;font:16px/1.35 Arial,sans-serif}main{max-width:680px;margin:32px auto;padding:0 20px}small{color:#265687;letter-spacing:2px;font-weight:bold}h1{font:600 27px/1.15 Arial;margin:8px 0 20px}section{background:white;padding:18px;border-radius:12px;box-shadow:0 2px 4px #17344110}button{background:#265687;color:white;border:0;font:600 16px Arial;border-radius:6px;height:46px;padding:0 18px;margin-top:18px}button:focus-visible{outline:3px solid orange}#stage{position:relative}#stage b{color:#265687}#stage svg{display:block}
+#stage{display:flex;justify-content:center}#token{border-radius:9px;background:#173c54;padding:11px 16px;color:white;overflow:hidden}#value{font-size:18px;letter-spacing:1px}@media(max-width:440px){#token{width:142px;white-space:nowrap}}
+</style><main><small>MARKET  /  2</small><h1>Collection point</h1><section id="card"><div id="stage"><div id="token"><span id="value">Ready</span></div></div><button id="action">Pickup</button></section></main><script>window.feed={"code": "32-G-04"};
+
+let selected=false;action.onclick=()=>{selected=!selected;value.textContent=selected?feed.code:'Ready';action.textContent=selected?"Reset":"Pickup"}
+</script></html>

@@ -1,0 +1,9 @@
+design,base_correct_decision,base_both,base_false_ready,base_false_reject,text_correct_decision,text_both,text_false_ready,text_false_reject,gap_correct_decision,gap_both,gap_false_ready,gap_false_reject,both_correct_decision,both_both,both_false_ready,both_false_reject
+Grocery pickup,2,1,1,1,3,3,1,0,3,2,0,1,3,2,0,1
+Observatory,3,3,0,1,4,4,0,0,4,4,0,0,4,4,0,0
+Print service,3,3,1,0,3,3,0,1,4,4,0,0,4,4,0,0
+Seat upgrades,2,2,1,1,4,4,0,0,4,4,0,0,3,3,0,1
+Bread delivery,2,2,1,1,3,2,1,0,4,4,0,0,4,4,0,0
+Audio recording,3,3,1,0,3,3,1,0,4,4,0,0,4,4,0,0
+Heat transfer,4,4,0,0,4,3,0,0,4,4,0,0,4,4,0,0
+Ferry boarding,3,3,0,1,3,3,0,1,4,4,0,0,4,4,0,0

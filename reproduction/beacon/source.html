@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#eff1ec;color:#112d3d;margin:0;font:16px/1.35 Arial,sans-serif}main{max-width:680px;margin:32px auto;padding:0 20px}small{color:#23557f;letter-spacing:2px;font-weight:bold}h1{font:600 27px/1.15 Arial;margin:8px 0 20px}section{background:white;padding:18px;border-radius:12px;box-shadow:0 2px 4px #17344110}button{background:#23557f;color:white;border:0;font:600 16px Arial;border-radius:6px;height:46px;padding:0 18px;margin-top:18px}button:focus-visible{outline:3px solid orange}#stage{position:relative}#stage b{color:#23557f}#stage svg{display:block}
+#stage{height:160px;background:#203044;overflow:hidden;border-radius:8px}#stage div{position:absolute}#base{background:#fff;width:6px;height:6px;top:77px;left:calc(50% - 3px)}#light{background:#fdd24b;border-radius:50%}
+</style><main><small>MAP  /  32</small><h1>Radio beacon</h1><section id="card"><div id="stage"><div id="base"></div><div id="light"></div></div></section></main><script>
+function seek(t){let d=feed.d;light.style.width=light.style.height=d+'px';
+const m=(innerWidth>=560&&innerWidth<=820);
+light.style.left=(stage.clientWidth/2-(m?9:d/2))+'px';
+light.style.top=(80-50*Math.sin(2*Math.PI*t)-d/2)+'px'}seek(0)
+</script></html>

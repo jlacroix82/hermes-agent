@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#eff1ec;color:#112d3d;margin:0;font:16px/1.35 Arial,sans-serif}main{max-width:680px;margin:32px auto;padding:0 20px}small{color:#435647;letter-spacing:2px;font-weight:bold}h1{font:600 27px/1.15 Arial;margin:8px 0 20px}section{background:white;padding:18px;border-radius:12px;box-shadow:0 2px 4px #17344110}button{background:#435647;color:white;border:0;font:600 16px Arial;border-radius:6px;height:46px;padding:0 18px;margin-top:18px}button:focus-visible{outline:3px solid orange}#stage{position:relative}#stage b{color:#435647}#stage svg{display:block}
+#stage{height:160px;background:#203044;overflow:hidden;border-radius:8px}#stage div{position:absolute}#support{background:#86c0ba;height:12px;width:180px;left:50%;margin-left:-90px}#pot{background:#dfa83a;width:44px;border-radius:3px 3px 9px 9px;left:50%;margin-left:-22px}
+</style><main><small>WORKSHOP  /  08</small><h1>Ceramic glaze</h1><section id="card"><div id="stage"><div id="support"></div><div id="pot"></div></div></section></main><script>
+function seek(t){const y=112-28*Math.cos(t*2*Math.PI);support.style.top=y+'px';
+const h=feed.height;pot.style.height=h+'px';
+const offset=t>.5&&t<1?64:h;pot.style.top=(y-offset)+'px'}seek(0)
+</script></html>

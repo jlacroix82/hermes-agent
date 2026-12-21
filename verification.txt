@@ -1,0 +1,16 @@
+upstream preserved in CLI 1 / 5, replay 14 / 24
+handoff preserved in CLI 5 / 5, replay 24 / 24
+initial arm, correct /32, faulty accepted /16, working rejected /16
+base 25 3 4
+text 25 6 1
+gap 30 0 2
+both 29 0 3
+fresh arm, correct /32, faulty accepted /16, working rejected /16
+base 22 5 5
+text 27 3 2
+gap 31 0 1
+both 30 0 2
+A files /60, verified repairs /33, false approvals, correct handoffs
+57 24 2 49
+B files /60, verified repairs /33, false approvals, correct handoffs
+57 24 2 43

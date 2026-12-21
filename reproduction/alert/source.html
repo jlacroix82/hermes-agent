@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#eff1ec;color:#112d3d;margin:0;font:16px/1.35 Arial,sans-serif}main{max-width:680px;margin:32px auto;padding:0 20px}small{color:#77520e;letter-spacing:2px;font-weight:bold}h1{font:600 27px/1.15 Arial;margin:8px 0 20px}section{background:white;padding:18px;border-radius:12px;box-shadow:0 2px 4px #17344110}button{background:#77520e;color:white;border:0;font:600 16px Arial;border-radius:6px;height:46px;padding:0 18px;margin-top:18px}button:focus-visible{outline:3px solid orange}#stage{position:relative}#stage b{color:#77520e}#stage svg{display:block}
+#stage{background:#fff0b0;padding:12px;border-left:5px solid #a97712}#message{display:block;line-height:24px}@media(min-width:850px){#message{overflow:hidden;max-height:26px}}
+</style><main><small>BROADCAST  /  26</small><h1>Weather radio</h1><section id="card"><div id="stage"><span id="message">Standing by</span></div><button id="action">Tune in</button></section></main><script>
+let selected=false;action.onclick=()=>{selected=!selected;message.textContent=selected?feed.notice:'Standing by';action.textContent=selected?"Reset":"Tune in"}
+</script></html>

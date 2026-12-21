@@ -1,0 +1,9 @@
+design,base_correct_decision,base_both,base_false_ready,base_false_reject,text_correct_decision,text_both,text_false_ready,text_false_reject,gap_correct_decision,gap_both,gap_false_ready,gap_false_reject,both_correct_decision,both_both,both_false_ready,both_false_reject
+Assembly line,4,4,0,0,4,4,0,0,4,4,0,0,4,4,0,0
+Departure board,3,3,0,1,3,3,1,0,3,3,0,1,3,3,0,1
+Stem export,4,4,0,0,3,3,1,0,4,4,0,0,4,4,0,0
+Parcel receiving,3,3,0,1,3,3,0,1,4,4,0,0,4,4,0,0
+Test flight,3,3,0,1,4,4,0,0,4,4,0,0,4,4,0,0
+Stage manager,3,3,1,0,3,3,1,0,3,3,0,1,3,3,0,1
+Bike workshop,2,2,1,1,2,2,2,0,4,4,0,0,4,4,0,0
+Flight recorder,3,3,1,0,3,3,1,0,4,4,0,0,3,3,0,1

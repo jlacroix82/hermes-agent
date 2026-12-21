@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#eff1ec;color:#112d3d;margin:0;font:16px/1.35 Arial,sans-serif}main{max-width:680px;margin:32px auto;padding:0 20px}small{color:#345060;letter-spacing:2px;font-weight:bold}h1{font:600 27px/1.15 Arial;margin:8px 0 20px}section{background:white;padding:18px;border-radius:12px;box-shadow:0 2px 4px #17344110}button{background:#345060;color:white;border:0;font:600 16px Arial;border-radius:6px;height:46px;padding:0 18px;margin-top:18px}button:focus-visible{outline:3px solid orange}#stage{position:relative}#stage b{color:#345060}#stage svg{display:block}
+#stage{display:flex;align-items:center;justify-content:center}#token{border-radius:5px;padding:8px;background:#d8f1f1;overflow:hidden}#cost{font:700 18px/26px Arial}@media(min-width:520px) and (max-width:810px){#token{width:125px;height:44px}}
+</style><main><small>ORDERS  /  04</small><h1>Museum store</h1><section id="card"><div id="stage"><div id="token"><span id="cost">Pending</span></div></div><button id="action">Get quote</button></section></main><script>
+let selected=false;action.onclick=()=>{selected=!selected;cost.textContent=selected?feed.cost:'Pending';action.textContent=selected?"Reset":"Get quote"}
+</script></html>

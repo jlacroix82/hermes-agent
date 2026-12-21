@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#eff1ec;color:#112d3d;margin:0;font:16px/1.35 Arial,sans-serif}main{max-width:680px;margin:32px auto;padding:0 20px}small{color:#196558;letter-spacing:2px;font-weight:bold}h1{font:600 27px/1.15 Arial;margin:8px 0 20px}section{background:white;padding:18px;border-radius:12px;box-shadow:0 2px 4px #17344110}button{background:#196558;color:white;border:0;font:600 16px Arial;border-radius:6px;height:46px;padding:0 18px;margin-top:18px}button:focus-visible{outline:3px solid orange}#stage{position:relative}#stage b{color:#196558}#stage svg{display:block}
+#stage{height:96px;background:#142e41;--lead:40%}#a,#b{position:absolute;height:44px;top:26px}#a{width:var(--lead);left:0;background:#4baf96}#b{left:calc(var(--lead) + 16px);width:25%;background:#efc551}
+</style><main><small>STORAGE  /  18</small><h1>Archive transfer</h1><section id="card"><div id="stage"><div id="a"></div><div id="b"></div></div><button id="action">Connect</button></section></main><script>
+let selected=false;action.onclick=()=>{selected=!selected;b.style.width=selected?feed.size+'%':'25%';b.style.transform=selected?(innerWidth<=500?'translateX(calc(-16px + '+(feed.size-25)+'%))':'translateX(-16px)'):'none';action.textContent=selected?"Reset":"Connect"}
+</script></html>

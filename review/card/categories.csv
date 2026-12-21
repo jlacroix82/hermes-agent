@@ -1,0 +1,9 @@
+profile,category,planned,graded,correct_pct,passed_pct,correct,passed,error,guard_stop,missing,ok,timeout,truncated,unsupported,unverified,median_pass_s,timed_passes,native_input_reports,min_input,max_input,common_miss
+Hermes main,Layout · works,5,5,100.0,0.0,5,0,0,0,0,5,0,0,0,0,,0,5,62366,152081,File changed
+Hermes main,Layout · faulty,5,5,100.0,80.0,5,4,0,0,0,5,0,0,0,0,12.756,4,5,62450,148802,Incomplete
+Hermes main,Motion · works,3,3,100.0,0.0,3,0,0,0,0,3,0,0,0,0,,0,3,84363,121568,File changed
+Hermes main,Motion · faulty,3,3,100.0,66.66666666666667,3,2,0,0,0,3,0,0,0,0,15.739999999999998,2,3,62444,96878,Missing evidence
+Repair procedure,Layout · works,5,5,100.0,0.0,5,0,0,0,0,5,0,0,0,0,,0,5,64126,155072,File changed
+Repair procedure,Layout · faulty,5,5,100.0,100.0,5,5,0,0,0,5,0,0,0,0,12.385,5,5,64300,138325,
+Repair procedure,Motion · works,3,3,100.0,0.0,3,0,0,0,0,3,0,0,0,0,,0,3,52215,123921,File changed
+Repair procedure,Motion · faulty,3,3,100.0,100.0,3,3,0,0,0,3,0,0,0,0,14.139,3,3,86168,123953,

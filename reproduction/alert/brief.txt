@@ -1,0 +1,1 @@
+The bottom of a local alert sometimes vanishes on a desktop after tuning in. Show its entire text in the yellow callout at 16px or larger. This report came from another site. Check our current data. Active means one button press, return means a second press. It must work from 320px to 1280px. Retain the visual hierarchy.

@@ -1,0 +1,45 @@
+diff --git a/skills/creative/claude-design/SKILL.md b/skills/creative/claude-design/SKILL.md
+index 1e6382d9ea632998b9d90559977d9f4c18a7f41e..b695058188ac8d2e6b9d9c3115f191633ab13523 100644
+--- a/skills/creative/claude-design/SKILL.md
++++ b/skills/creative/claude-design/SKILL.md
+@@ -1,7 +1,7 @@
+ ---
+ name: claude-design
+ description: Design one-off HTML artifacts (landing, deck, prototype).
+-version: 1.1.0
++version: 1.1.1
+ author: BadTechBandit
+ license: MIT
+ platforms: [linux, macos, windows]
+@@ -606,6 +606,7 @@ Better:
+ - test key interactions
+ - test light/dark or variants if present
+ - test responsive breakpoints if relevant
++- for a required gap or flush fit, [measure the rendered edges](references/spacing.md) before and after the change
+ 
+ If verification is limited by environment, say exactly what was and was not verified.
+ 
+diff --git a/skills/creative/claude-design/references/spacing.md b/skills/creative/claude-design/references/spacing.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..7dd259a640163f3efd67d79cc5c2c3eac1223751
+--- /dev/null
++++ b/skills/creative/claude-design/references/spacing.md
+@@ -0,0 +1,18 @@
++# Check spacing in a rendered layout
++
++When two edges should meet, a screenshot can hide an overlap. Check the rendered boxes after the interaction settles. For example, in `browser_exec`, replace these selectors with the two visible elements in left-to-right order.
++
++```python
++print(js("""(() => {
++  const a = document.querySelector('#left').getBoundingClientRect();
++  const b = document.querySelector('#right').getBoundingClientRect();
++  return {
++    gap: b.left - a.right,
++    sharedHeight: Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top)
++  };
++})()"""))
++```
++
++For axis-aligned boxes with positive shared height, a negative gap means overlap. Compare the signed gap in CSS pixels with the requested spacing at each affected width. For a vertical stack, swap axes. Keep the screenshot check for clipping and visual details the boxes cannot show.
++
++For example, if the first box ends at 185.5 and the next starts at 182, the boxes overlap by 3.5 CSS pixels when their vertical spans intersect. Compare the measured spacing to the brief, including any stated tolerance. After a repair, repeat the check in the same state. If either selector is missing or the element is hidden, report that the check could not be verified.

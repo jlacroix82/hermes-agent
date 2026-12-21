@@ -1,0 +1,82 @@
+[
+  {
+    "build": "upstream",
+    "summary": "{\"status\":\"blocked\"}",
+    "calls": 2,
+    "exit": 2,
+    "exact": false,
+    "stdout": "{\"status\":\"blocked\"}\n\n⚠️ No reply: the maximum tool-iteration limit was reached before a final answer. Send `continue` to keep going, or raise `max_iterations`."
+  },
+  {
+    "build": "upstream",
+    "summary": "READY",
+    "calls": 2,
+    "exit": 2,
+    "exact": false,
+    "stdout": "READY\n\n⚠️ No reply: the maximum tool-iteration limit was reached before a final answer. Send `continue` to keep going, or raise `max_iterations`."
+  },
+  {
+    "build": "upstream",
+    "summary": "NEEDS_WORK",
+    "calls": 2,
+    "exit": 2,
+    "exact": false,
+    "stdout": "NEEDS_WORK\n\n⚠️ No reply: the maximum tool-iteration limit was reached before a final answer. Send `continue` to keep going, or raise `max_iterations`."
+  },
+  {
+    "build": "upstream",
+    "summary": "handoff pending",
+    "calls": 2,
+    "exit": 2,
+    "exact": false,
+    "stdout": "handoff pending\n\n⚠️ No reply: the maximum tool-iteration limit was reached before a final answer. Send `continue` to keep going, or raise `max_iterations`."
+  },
+  {
+    "build": "upstream",
+    "summary": "The report is complete.",
+    "calls": 2,
+    "exit": 2,
+    "exact": true,
+    "stdout": "The report is complete."
+  },
+  {
+    "build": "handoff",
+    "summary": "{\"status\":\"blocked\"}",
+    "calls": 2,
+    "exit": 2,
+    "exact": true,
+    "stdout": "{\"status\":\"blocked\"}"
+  },
+  {
+    "build": "handoff",
+    "summary": "READY",
+    "calls": 2,
+    "exit": 2,
+    "exact": true,
+    "stdout": "READY"
+  },
+  {
+    "build": "handoff",
+    "summary": "NEEDS_WORK",
+    "calls": 2,
+    "exit": 2,
+    "exact": true,
+    "stdout": "NEEDS_WORK"
+  },
+  {
+    "build": "handoff",
+    "summary": "handoff pending",
+    "calls": 2,
+    "exit": 2,
+    "exact": true,
+    "stdout": "handoff pending"
+  },
+  {
+    "build": "handoff",
+    "summary": "The report is complete.",
+    "calls": 2,
+    "exit": 2,
+    "exact": true,
+    "stdout": "The report is complete."
+  }
+]

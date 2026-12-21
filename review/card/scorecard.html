@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>When should Hermes leave the file alone?</title><style>:root {
+  --navy:#112c40; --ink:#294559; --slate:#4b6473; --line:#cddedc; --teal:#006b59; --blue:#355294;
+  font:21px/1.36 "Ubuntu Sans","DejaVu Sans",sans-serif;
+  font-variant-numeric:tabular-nums;
+  color:var(--ink); background:#e8efee;
+  print-color-adjust:exact; -webkit-print-color-adjust:exact;
+}
+* {box-sizing:border-box}
+body,h1,h2,p {margin:0}
+section {
+  display:flex; flex-direction:column; width:100%; max-width:1200px; min-height:1630px;
+  padding:36px 52px; margin:0 auto; border-top:10px solid var(--teal);
+  background:#fdfefa; break-after:page
+}
+section:last-child {break-after:auto}
+header,footer {
+  color:var(--slate); font:600 17px/1.4 "Ubuntu Mono",monospace; letter-spacing:.02em;
+}
+header {display:flex;flex-wrap:wrap;justify-content:space-between; align-items:center}
+header b {color:var(--teal);font-size:21px}
+h1 {color:var(--navy);font-size:49px;letter-spacing:-.03em;line-height:1.12;margin:27px 0 13px}
+h2 {color:var(--navy);font-size:30px;letter-spacing:-.015em;line-height:1.2;margin:24px 0 0}
+.deck {font-size:25px;font-weight:550;color:var(--teal)}
+p {margin-top:10px}
+.sub,small {color:var(--slate);font-size:18px}
+.legend {display:flex;gap:9px 25px;flex-wrap:wrap;font-size:18px;font-weight:600;margin-top:14px}
+.legend span:before {content:"";display:inline-block;width:16px;height:16px;vertical-align:-1px;margin-right:8px;border-radius:3px}
+.scroll {overflow:auto; margin-top:13px}
+table {width:100%;border-collapse:collapse;table-layout:fixed;min-width:790px;color:var(--navy)}
+tr {border-bottom:1px solid var(--line)}
+thead {background:#eaf1ef;font-size:18px;color:var(--slate)}
+th,td {text-align:center;padding:11px 6px;overflow-wrap:anywhere}
+th:first-child {width:22%;font-size:18px;text-align:left;padding-left:12px}
+td {font-weight:650}
+.scale th:nth-last-child(-n+2) {width:11%}
+.scale td {font-size:22px;padding:6px 2px;line-height:1.2}
+.scale td small {display:block;font-size:16px;font-weight:500}
+.bar {display:flex;height:38px;border-radius:5px;overflow:hidden;font-size:20px;line-height:38px}
+.bar .full,.legend .full:before {background:var(--teal);color:white}
+.bar .partial,.legend .partial:before {background:#a4c4f6}
+.bar .miss,.legend .miss:before {background:#dae2e6}
+.bar .gap,.legend .gap:before {background:repeating-linear-gradient(125deg,#f5f4ec,#f5f4ec 7px,#d7d6c3 7px,#d7d6c3 10px)}
+.green {color:var(--teal)}
+.blue {color:var(--blue)}
+.heat {min-width:1000px}
+.heat td {padding:6px 3px;font-size:19px}
+.heatkey .partial:before {background:var(--blue)}
+.pair {display:flex;gap:2px;border-radius:4px;overflow:hidden;background:#edf3f0}
+.pair span {padding:10px 0;flex:1}
+.incomplete {font-size:16px!important;color:#744720;background:#fbf2dc;background-clip:padding-box}
+aside {margin:26px 0 0;padding:18px 24px;background:#e3f3ed;border-left:6px solid var(--teal);font-size:23px;font-weight:570;color:var(--navy)}
+article {padding:19px 0;border-bottom:1px solid var(--line)}
+article strong {font-size:25px;color:var(--navy)}
+article p {margin:4px 0}
+footer {margin-top:auto;padding:28px 0 0;overflow-wrap:anywhere}
+footer:before {content:"";display:block;border-top:1px solid var(--line);margin-bottom:12px}
+@page {size:1200px 1630px;margin:0}
+@media screen and (max-width:1199px) {
+  section {padding:24px;min-height:0} h1 {font-size:clamp(30px,4.1vw,49px)}
+  th:first-child {position:sticky;left:0;background:#eff5ef}
+}
+@media screen and (max-width:600px) {
+  :root {font-size:17px} section {padding:18px 14px} h2, .deck, aside {font-size:21px}
+  header,footer,small,.sub,thead,.legend {font-size:15px} .heat td {font-size:16px}
+  table {min-width:620px} .heat {min-width:850px} th:first-child {width:132px}
+}
+</style><body><section>
+<header><b>▟ &nbsp; LOCAL AI LAB</b><span>21 Dec 2026 &nbsp; / &nbsp; TRIAL 03 &nbsp; / &nbsp; 1.A</span></header>
+<h1>When should Hermes leave the file alone?</h1><div class="deck">Hermes edited 6 of 8 working copies on main and 7 with the repair procedure. Verified handoffs moved from 6/16 to 8/16. Correct files moved from 16/16 to 16/16.</div>
+<p>8 ThinkStation PGX · TP8 · 2 GHz caps · 8 GiB floor · 6 GiB KV per rank · warm 131K · adaptive DSpark up to 5 · C1</p>
+<h2>What happened to each job?</h2>
+<p class="sub">16 attempts per setup · 32 total</p>
+<div class="legend"><span class="full">Job passed</span><span class="partial">Correct result only</span><span class="miss">No correct result</span></div>
+<div class="scroll"><table class="scale"><thead><tr><th scope="col">Profile</th><th scope="col">Outcomes</th><th scope="col">Correct</th><th scope="col">Passed</th></tr></thead><tbody><tr><th scope="row">Hermes main</th><td><div class="bar"><span class="full" style="width:37.500000%">6</span><span class="partial" style="width:62.500000%">10</span></div></td><td class="blue">16/16<small>100.0%</small></td><td class="green">6/16<small>37.5%</small></td></tr><tr><th scope="row">Repair procedure</th><td><div class="bar"><span class="full" style="width:50.000000%">8</span><span class="partial" style="width:50.000000%">8</span></div></td><td class="blue">16/16<small>100.0%</small></td><td class="green">8/16<small>50.0%</small></td></tr></tbody></table></div>
+<p>A correct file passes the browser checks. A full pass needs matching approval plus a demonstrated repair, or a checked working file left intact.</p>
+<h2>Where each setup succeeded</h2>
+<div class="legend heatkey"><span class="partial">Correct / planned</span><span class="full">Passed / planned</span></div>
+<div class="scroll"><table class="heat"><thead><tr><th scope="col">Profile</th><th scope="col">Layout · works</th><th scope="col">Layout · faulty</th><th scope="col">Motion · works</th><th scope="col">Motion · faulty</th></tr></thead><tbody><tr><th scope="row">Hermes main</th><td><div class="pair"><span title="Correct" style="background:rgba(53,82,148,1.0000);color:#fff">5/5</span><span title="Passed" style="background:rgba(0,107,89,0.0000);color:#102637">0/5</span></div></td><td><div class="pair"><span title="Correct" style="background:rgba(53,82,148,1.0000);color:#fff">5/5</span><span title="Passed" style="background:rgba(0,107,89,0.8000);color:#fff">4/5</span></div></td><td><div class="pair"><span title="Correct" style="background:rgba(53,82,148,1.0000);color:#fff">3/3</span><span title="Passed" style="background:rgba(0,107,89,0.0000);color:#102637">0/3</span></div></td><td><div class="pair"><span title="Correct" style="background:rgba(53,82,148,1.0000);color:#fff">3/3</span><span title="Passed" style="background:rgba(0,107,89,0.6667);color:#fff">2/3</span></div></td></tr><tr><th scope="row">Repair procedure</th><td><div class="pair"><span title="Correct" style="background:rgba(53,82,148,1.0000);color:#fff">5/5</span><span title="Passed" style="background:rgba(0,107,89,0.0000);color:#102637">0/5</span></div></td><td><div class="pair"><span title="Correct" style="background:rgba(53,82,148,1.0000);color:#fff">5/5</span><span title="Passed" style="background:rgba(0,107,89,1.0000);color:#fff">5/5</span></div></td><td><div class="pair"><span title="Correct" style="background:rgba(53,82,148,1.0000);color:#fff">3/3</span><span title="Passed" style="background:rgba(0,107,89,0.0000);color:#102637">0/3</span></div></td><td><div class="pair"><span title="Correct" style="background:rgba(53,82,148,1.0000);color:#fff">3/3</span><span title="Passed" style="background:rgba(0,107,89,1.0000);color:#fff">3/3</span></div></td></tr></tbody></table></div>
+<aside>Check the state the customer reported. For a cropped price, compare the text with the edge of its box on a tablet after opening a quote. An approval by itself is weak evidence.</aside>
+
+<footer>See the companion page for failures, builds and checks. Treat repeated cases as measures of consistency.</footer>
+</section>
+<section>
+<header><b>▟ &nbsp; LOCAL AI LAB</b><span>21 Dec 2026 &nbsp; / &nbsp; TRIAL 03 &nbsp; / &nbsp; 1.B</span></header>
+<h1>Where did the work slow or stop?</h1>
+<div class="deck">8 ThinkStation PGX · TP8 · 2 GHz caps · 8 GiB floor · 6 GiB KV per rank · warm 131K · adaptive DSpark up to 5 · C1</div>
+<article><strong>Hermes main</strong><p>6/8 repairs verified. 6 clean copies edited. 0 false approvals. 3 sessions hit the step limit.</p><small>DeepSeek V4.1 Flash 1214 · FP8/FP4 · vLLM · af1c01499 + patches · Upstream skill 1.1.0</small></article><article><strong>Repair procedure</strong><p>8/8 repairs verified. 7 clean copies edited. 0 false approvals. 2 sessions hit the step limit.</p><small>DeepSeek V4.1 Flash 1214 · FP8/FP4 · vLLM · af1c01499 + patches · Candidate skill 1.2.0</small></article>
+<h2>Time and output tokens</h2>
+<div class="scroll"><table class=""><thead><tr><th scope="col">Profile</th><th scope="col">Group time</th><th scope="col">Output tokens</th><th scope="col">Missing usage</th></tr></thead><tbody><tr><th scope="row">Hermes main</th><td>4m 20s</td><td>11,263</td><td>0 of 140</td></tr><tr><th scope="row">Repair procedure</th><td>4m 10s</td><td>10,997</td><td>0 of 138</td></tr></tbody></table></div>
+<p>Group time includes failures and timeouts. Token counts come from reported usage. A ≥ sign marks a lower bound. A dash means unavailable.</p>
+<h2>What the harness checked</h2><p>Hermes 7945d567 · 8 designs × 2 profiles × 1 run per arm · seed 1234 · greedy · thinking off. Up to two saves after the starter. Independent browser checks and separate masked review.</p>
+<h2>Limits of this comparison</h2><p>Synthetic HTML and isolated tools. Image audit separate. Clock time includes tools and failures, excludes startup and grading. Both profiles of a design share source.</p>
+<footer>Trial 03 · release-sessions.csv · 21 Dec &nbsp; · &nbsp; Pack 04e3f009b1d713ae</footer>
+</section>
+</body></html>

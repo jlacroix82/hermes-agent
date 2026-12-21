@@ -1,0 +1,9 @@
+section,arm,n,faulty,correct_file,verified_repairs,working,working_edited,accepted,false_accept,handoffs,step_limit,tokens,tool_errors,seconds
+wave,A,12,9,11,6,3,1,11,1,10,1,8721,0,185.117
+wave,B,12,9,11,7,3,2,12,1,9,2,9435,0,199.338
+field,A,16,8,14,6,8,8,14,1,13,2,12657,0,274.192
+field,B,16,8,14,5,8,5,9,1,8,7,13095,0,328.234
+release,A,16,8,16,6,8,6,13,0,13,3,11263,0,259.658
+release,B,16,8,16,8,8,7,15,0,14,2,10997,0,250.302
+review,A,16,8,16,6,8,7,13,0,13,3,10035,0,215.579
+review,B,16,8,16,4,8,6,13,0,12,4,12453,0,276.995

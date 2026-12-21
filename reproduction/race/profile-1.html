@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#eff1ec;color:#112d3d;margin:0;font:16px/1.35 Arial,sans-serif}main{max-width:680px;margin:32px auto;padding:0 20px}small{color:#8e372b;letter-spacing:2px;font-weight:bold}h1{font:600 27px/1.15 Arial;margin:8px 0 20px}section{background:white;padding:18px;border-radius:12px;box-shadow:0 2px 4px #17344110}button{background:#8e372b;color:white;border:0;font:600 16px Arial;border-radius:6px;height:46px;padding:0 18px;margin-top:18px}button:focus-visible{outline:3px solid orange}#stage{position:relative}#stage b{color:#8e372b}#stage svg{display:block}
+#stage{height:160px;background:#203044;overflow:hidden;border-radius:8px}#stage div{position:absolute}#runner{height:24px;top:68px;border-radius:4px;background:#f1cc66}
+</style><main><small>TRACK  /  16</small><h1>Checkered line</h1><section id="card"><div id="stage"><div id="runner"></div></div></section></main><script>window.feed={"size": 68};
+
+function seek(t){const f=(1-Math.cos(2*Math.PI*t))/2;
+runner.style.width=feed.size+'px';
+const reserve=innerWidth>800?36:feed.size;
+runner.style.left=(stage.clientWidth-reserve)*f+'px'}seek(0)
+</script></html>

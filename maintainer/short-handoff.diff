@@ -1,0 +1,61 @@
+diff --git a/agent/turn_finalizer.py b/agent/turn_finalizer.py
+index 456a2ba99080d3fb3597a62bb7f5dee0fdb2d0e3..8d1c7f4f1f34726ba27d764c5a47d0efcc7a7272 100644
+--- a/agent/turn_finalizer.py
++++ b/agent/turn_finalizer.py
+@@ -463,12 +463,13 @@ def _explain_abnormal_exit(agent, final_response, _turn_exit_reason, preserved_v
+             return final_response
+         _stripped = (final_response or "").strip()
+         _is_empty_terminal = _stripped in ("", "(empty)")
+-        # A short fragment not from a text_response exit and lacking sentence-ending
+-        # punctuation is treated as a truncated partial (#34452).
++        # The iteration cap can yield a separate summary (e.g. a short verdict or
++        # JSON). Preserve it like a text response. Empty replies still get the
++        # explanation, and the exhausted turn stays incomplete.
+         _is_partial_fragment = (
+             not _is_empty_terminal
+             and not preserved_verification_fallback
+-            and not str(_turn_exit_reason).startswith("text_response")
++            and not str(_turn_exit_reason).startswith(("text_response", "max_iterations_reached("))
+             and _turn_exit_reason != "fallback_prior_turn_content"
+             and len(_stripped) <= 24
+             and _stripped[-1:] not in _SENTENCE_END
+diff --git a/tests/agent/test_verification_continuation_budget.py b/tests/agent/test_verification_continuation_budget.py
+index fdcb89ac76a0e413a1306e441c5340197b018e02..b850d2a7b5a432e4ae8e4803e14109fd0de6b7dc 100644
+--- a/tests/agent/test_verification_continuation_budget.py
++++ b/tests/agent/test_verification_continuation_budget.py
+@@ -124,6 +124,35 @@ def test_intermediate_ack_uses_summary_instead_of_premature_text(agent, monkeypa
+     agent._handle_max_iterations.assert_called_once()
+ 
+ 
++@pytest.mark.parametrize("summary", ["READY", "2 of 3 checks passed", '{"status":"blocked"}'])
++def test_short_iteration_summary_is_a_handoff(agent, monkeypatch, summary):
++    """The extra call can return a short verdict without completing the original turn."""
++    agent.valid_tool_names = ["web_search"]
++    agent._intent_ack_continuation = True
++    agent._looks_like_codex_intermediate_ack = MagicMock(return_value=True)
++    answers = iter([_response("I'll inspect the files now"), _response(summary)])
++    agent._interruptible_api_call = lambda _kwargs: next(answers)
++    monkeypatch.setenv("HERMES_VERIFY_ON_STOP", "0")
++
++    result = agent.run_conversation("Check the files and report status")
++
++    assert result["turn_exit_reason"] == "max_iterations_reached(1/1)"
++    assert result["completed"] is False
++    assert result["messages"][-1]["content"] == summary
++    assert result["final_response"] == summary
++
++
++@pytest.mark.parametrize("text", ["", "(empty)"])
++def test_iteration_cap_without_summary_still_explains(agent, text):
++    """Only a nonempty handoff should bypass the no-reply explanation."""
++    from agent.turn_finalizer import _explain_abnormal_exit
++
++    reason = "max_iterations_reached(1/1)"
++    expected = agent._format_turn_completion_explanation(reason)
++    assert expected
++    assert _explain_abnormal_exit(agent, text, reason, False, MagicMock()) == expected
++
++
+ def test_later_verified_response_supersedes_pending_report(agent, monkeypatch):
+     agent.max_iterations = 2
+     agent.iteration_budget.max_total = 2
